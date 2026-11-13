@@ -56,7 +56,7 @@
     button.addEventListener("click", () => {
         player.hidden = false;
         if (audio.paused) {
-            audio.play();
+            audio.play().catch(() => {});
         } else {
             audio.pause();
         }
